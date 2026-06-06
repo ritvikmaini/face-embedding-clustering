@@ -101,6 +101,9 @@ Deterministic given `random_state` (synthetic generation, UMAP, Chinese Whispers
 
 Based on the author's bachelor thesis at **Hochschule Darmstadt (h_da)**, graded **1.0** and nominated for **Dissertation des Jahres 2025**. This repository is a clean public re-implementation of the thesis's evaluation methodology; the original production data source and any proprietary code are not included.
 
+- 📄 [Thesis (PDF)](docs/thesis.pdf)
+- 🎓 [Defense presentation (PDF)](docs/presentation.pdf)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
