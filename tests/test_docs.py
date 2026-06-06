@@ -5,7 +5,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_docs_present():
     for rel in [
-        "README.md", "LICENSE", "LEDGER.md", "CONTRIBUTING.md",
+        "README.md", "LICENSE", "CONTRIBUTING.md",
         "docs/methodology.md", "docs/architecture.png",
         "docs/synthetic_projection.png", "docs/hopkins_null.png",
         "docs/composite_boxplot.png", "docs/lfw_projection.png",

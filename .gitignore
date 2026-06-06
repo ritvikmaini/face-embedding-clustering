@@ -19,8 +19,11 @@ __pycache__/
 *.egg-info/
 build/
 dist/
-# Notebooks: committed WITH curated outputs (see LEDGER R-023); only strip checkpoints
+# Notebooks: committed WITH curated outputs; only strip checkpoints
 .ipynb_checkpoints/
 # OS / IDE
 .DS_Store
 .idea/
+
+# Internal working notes (kept local, not published)
+LEDGER.md

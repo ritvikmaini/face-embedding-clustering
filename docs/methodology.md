@@ -43,7 +43,7 @@ Evaluation is incremental and resumable: every `(embedding, labels)` pair that i
 
 It is a whole-set post-pass (normalization is across all valid records), computed once after every record exists. The `(1 − noise)` and `(1 − DBI)` inversions make low noise and low Davies–Bouldin score high.
 
-**Missing-value handling, named honestly.** A valid record whose DBCV or Hopkins term is missing receives zero credit on that term — i.e. *missing is treated as worst*. This is a deliberate, thesis-faithful choice, not an oversight; it is documented in the project ledger. Because the composite is a derived ranking signal, the raw per-metric components are kept in every record so a consumer can apply a different policy (exclude-and-renormalize, impute) without re-running anything.
+**Missing-value handling, named honestly.** A valid record whose DBCV or Hopkins term is missing receives zero credit on that term — i.e. *missing is treated as worst*. This is a deliberate, thesis-faithful choice, not an oversight. Because the composite is a derived ranking signal, the raw per-metric components are kept in every record so a consumer can apply a different policy (exclude-and-renormalize, impute) without re-running anything.
 
 ## 4. From-scratch Chinese Whispers (`cluster/chinese_whispers.py`)
 
@@ -67,4 +67,4 @@ Every external report also includes **coverage** — the fraction of points the 
 - **JSON sidecars** carry the metadata for every reduced array and label set; nothing downstream parses filenames, which removes a whole class of brittle naming bugs.
 - **Two data paths.** The synthetic generator is deterministic and runs in CI; the LFW path is the real-data showcase, gated behind an optional install and never run in CI.
 
-Every claim above is exercised by the test suite and, where it is a non-obvious decision or a fixed gotcha, recorded in the project ledger.
+Every claim above is exercised by the test suite.

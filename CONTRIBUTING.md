@@ -28,16 +28,6 @@ This is a clean public re-implementation. It must contain **no** private data, *
 
 If you find yourself wanting to name a forbidden identifier to explain something, paraphrase it instead.
 
-## The knowledge ledger
-
-`LEDGER.md` is the project's decision and gotcha log. Three entry kinds, never renumbered:
-
-- **R-NNN** — a locked requirement or decision.
-- **L-NNN** — a lesson or technical gotcha (often a fixed bug worth remembering).
-- **B-NNN** — a boundary / never-carry rule for proprietary safety.
-
-When a change embodies a non-obvious decision, fixes a subtle bug, or touches the boundary, append an entry at the next sequential id in the same commit as the change. New ids continue from the highest existing number; don't reuse or renumber.
-
 ## Pull requests
 
-Keep commits focused and the suite green. A PR should explain what changed and why, link any ledger entries it adds, and confirm `ruff` and `pytest` pass.
+Keep commits focused and the suite green. A PR should explain what changed and why, and confirm `ruff` and `pytest` pass.
