@@ -50,3 +50,12 @@ def test_cluster_size_hist(tmp_path):
 def test_architecture(tmp_path):
     out = render_architecture(tmp_path / "arch.png")
     assert out.exists() and out.stat().st_size > 0
+
+def test_projection_comparison(tmp_path):
+    from facecluster.viz.projection import plot_projection_comparison
+    X, y = make_synthetic(n_identities=6, per_identity=20, dim=32, spread=0.05, random_state=1)
+    pred = y.copy()
+    pred[:10] = -1  # some noise in the predicted panel
+    out = plot_projection_comparison(X, pred, y, tmp_path / "pair.png", method="pca",
+                                     random_state=0, ari=0.87)
+    assert out.exists() and out.stat().st_size > 0
