@@ -1,4 +1,4 @@
-[![CI](https://github.com/ritvikmaini/face-cluster-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/ritvikmaini/face-cluster-eval/actions/workflows/ci.yml)
+[![CI](https://github.com/ritvikmaini/face-embedding-clustering/actions/workflows/ci.yml/badge.svg)](https://github.com/ritvikmaini/face-embedding-clustering/actions/workflows/ci.yml)
 
 # face-cluster-eval
 
