@@ -39,3 +39,22 @@ def test_no_proprietary_tokens_in_tracked_files():
             if token in text:
                 hits.append(f"{path.relative_to(REPO)}: {token}")
     assert not hits, "Forbidden proprietary tokens in tracked files:\n" + "\n".join(hits)
+
+
+def test_no_absolute_home_paths_in_tracked_files():
+    # Kept notebook outputs (R-023) must not embed local absolute paths. Scan tracked text files.
+    bad = ("/users/", "/home/")
+    hits = []
+    for path in _tracked_files():
+        if path.name == "test_no_secrets.py":
+            continue
+        if path.suffix.lower() in BINARY_SUFFIXES:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8", errors="ignore").lower()
+        except OSError:
+            continue
+        for token in bad:
+            if token in text:
+                hits.append(f"{path.relative_to(REPO)}: {token}")
+    assert not hits, "Absolute home paths in tracked files:\n" + "\n".join(hits)
