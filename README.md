@@ -1,5 +1,4 @@
-<!-- CI badge: OWNER is finalized at publish (when the GitHub repo is created). -->
-[![CI](https://github.com/OWNER/face-cluster-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/face-cluster-eval/actions/workflows/ci.yml)
+[![CI](https://github.com/ritvikmaini/face-cluster-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/ritvikmaini/face-cluster-eval/actions/workflows/ci.yml)
 
 # face-cluster-eval
 
