@@ -1,6 +1,6 @@
 [![CI](https://github.com/ritvikmaini/face-embedding-clustering/actions/workflows/ci.yml/badge.svg)](https://github.com/ritvikmaini/face-embedding-clustering/actions/workflows/ci.yml)
 
-# face-cluster-eval
+# face-embedding-clustering
 
 **Unsupervised identity grouping of face embeddings — with an evaluation methodology you can trust.**
 
