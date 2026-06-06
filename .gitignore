@@ -2,10 +2,11 @@
 /data/
 *.npy
 *.npz
-# Credentials & secrets (defense in depth; none should ever exist here)
-*.json.key
+# Credentials & secrets (defense in depth; none should ever exist in this repo)
 *service-account*.json
-tb-bi-prod*.json
+*.credentials.json
+*-key.json
+*.pem
 *.env
 .env
 # Thesis/presentation are added explicitly after human leak review only
