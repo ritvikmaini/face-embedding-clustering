@@ -1,0 +1,1708 @@
+[
+  {
+    "filtered_at": null,
+    "number_of_clusters": 42,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 13, \"1\": 12, \"2\": 48, \"3\": 22, \"4\": 14, \"5\": 27, \"6\": 16, \"7\": 26, \"8\": 32, \"9\": 14, \"10\": 29, \"11\": 34, \"12\": 20, \"13\": 13, \"14\": 36, \"15\": 8, \"16\": 20, \"17\": 26, \"18\": 19, \"19\": 12, \"20\": 14, \"21\": 11, \"22\": 15, \"23\": 36, \"24\": 25, \"25\": 17, \"26\": 30, \"27\": 5, \"28\": 10, \"29\": 77, \"30\": 12, \"31\": 29, \"32\": 235, \"33\": 39, \"34\": 16, \"35\": 8, \"36\": 29, \"37\": 7, \"38\": 5, \"39\": 5, \"40\": 17, \"41\": 20}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.6854478858571692,
+    "davies_bouldin_index": 1.1127438777480025,
+    "calinski_harabasz_index": 209.2230325920769,
+    "dbcv_score": 0.22777770439003484,
+    "mean_intra_cluster_distance": 0.26183233925169475,
+    "mean_inter_cluster_distance": 0.7223814278187027,
+    "separation_cohesion_ratio": 2.7589465452710575,
+    "dunn_index": 0.24844826507540746,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_pca_dim16_svd_solverfull/agglomerative_p_linkageaverage_metriccosine_threshold0.5.npy",
+    "external": {
+      "ari": 0.9533994213209802,
+      "nmi": 0.93963492767245,
+      "homogeneity": 0.8885959016771144,
+      "completeness": 0.9968943841846555,
+      "v_measure": 0.93963492767245,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.5333782443247238
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 20,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 64, \"1\": 49, \"2\": 47, \"3\": 48, \"4\": 41, \"5\": 82, \"6\": 49, \"7\": 45, \"8\": 110, \"9\": 44, \"10\": 32, \"11\": 36, \"12\": 17, \"13\": 43, \"14\": 48, \"15\": 235, \"16\": 26, \"17\": 29, \"18\": 46, \"19\": 12}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.5684613130758229,
+    "davies_bouldin_index": 1.2488035699869375,
+    "calinski_harabasz_index": 224.23693864158662,
+    "dbcv_score": -0.12588269732225477,
+    "mean_intra_cluster_distance": 0.3650105383836582,
+    "mean_inter_cluster_distance": 0.8720099014996903,
+    "separation_cohesion_ratio": 2.388999247422087,
+    "dunn_index": 0.2136895968779404,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.7
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_pca_dim16_svd_solverfull/agglomerative_p_linkageaverage_metriccosine_threshold0.7.npy",
+    "external": {
+      "ari": 0.8210405499980854,
+      "nmi": 0.8497103755220086,
+      "homogeneity": 0.7407374238771448,
+      "completeness": 0.9962767807785774,
+      "v_measure": 0.8497103755220085,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.41656560323082037
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 75,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 11, \"1\": 10, \"2\": 12, \"3\": 5, \"4\": 5, \"5\": 10, \"6\": 12, \"7\": 5, \"8\": 5, \"9\": 6, \"10\": 12, \"11\": 8, \"12\": 14, \"13\": 6, \"14\": 42, \"15\": 235, \"16\": 5, \"17\": 5, \"18\": 7, \"19\": 5, \"20\": 8, \"21\": 6, \"22\": 8, \"23\": 6, \"24\": 13, \"25\": 5, \"26\": 5, \"27\": 6, \"28\": 5, \"29\": 5, \"30\": 13, \"31\": 9, \"32\": 5, \"33\": 11, \"34\": 20, \"35\": 5, \"36\": 6, \"37\": 15, \"38\": 39, \"39\": 7, \"40\": 10, \"41\": 8, \"42\": 6, \"43\": 11, \"44\": 9, \"45\": 5, \"46\": 7, \"47\": 15, \"48\": 77, \"49\": 7, \"50\": 21, \"51\": 35, \"52\": 5, \"53\": 5, \"54\": 9, \"55\": 19, \"56\": 29, \"57\": 8, \"58\": 8, \"59\": 19, \"60\": 5, \"61\": 6, \"62\": 24, \"63\": 7, \"64\": 7, \"65\": 12, \"66\": 6, \"67\": 8, \"68\": 17, \"69\": 5, \"70\": 9, \"71\": 21, \"72\": 5, \"73\": 36, \"74\": 5}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.8274854531771929,
+    "davies_bouldin_index": 0.8013859936142321,
+    "calinski_harabasz_index": 131.87116985047976,
+    "dbcv_score": 0.5728401958084507,
+    "mean_intra_cluster_distance": 0.2684522509899886,
+    "mean_inter_cluster_distance": 0.9052175194405222,
+    "separation_cohesion_ratio": 3.3719870707073363,
+    "dunn_index": 0.5519432436119818,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_pca_dim32_svd_solverfull/agglomerative_p_linkageaverage_metriccosine_threshold0.5.npy",
+    "external": {
+      "ari": 0.9977996585254192,
+      "nmi": 0.9953181898158742,
+      "homogeneity": 0.9906800140369459,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9953181898158743,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.6326422287155271
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 42,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 36, \"1\": 22, \"2\": 17, \"3\": 22, \"4\": 35, \"5\": 23, \"6\": 29, \"7\": 10, \"8\": 25, \"9\": 16, \"10\": 14, \"11\": 77, \"12\": 26, \"13\": 20, \"14\": 42, \"15\": 20, \"16\": 13, \"17\": 14, \"18\": 10, \"19\": 5, \"20\": 15, \"21\": 11, \"22\": 23, \"23\": 15, \"24\": 13, \"25\": 35, \"26\": 25, \"27\": 19, \"28\": 8, \"29\": 19, \"30\": 24, \"31\": 235, \"32\": 12, \"33\": 17, \"34\": 20, \"35\": 21, \"36\": 36, \"37\": 15, \"38\": 39, \"39\": 7, \"40\": 10, \"41\": 8}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.6979686799085828,
+    "davies_bouldin_index": 1.1464797873934987,
+    "calinski_harabasz_index": 124.90547548615237,
+    "dbcv_score": 0.3425433932635356,
+    "mean_intra_cluster_distance": 0.382779822011292,
+    "mean_inter_cluster_distance": 0.9910455407927035,
+    "separation_cohesion_ratio": 2.589074668526983,
+    "dunn_index": 0.4456072287406309,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.7
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_pca_dim32_svd_solverfull/agglomerative_p_linkageaverage_metriccosine_threshold0.7.npy",
+    "external": {
+      "ari": 0.9598433098620275,
+      "nmi": 0.9456574010768113,
+      "homogeneity": 0.8969166208807471,
+      "completeness": 0.9999999999999999,
+      "v_measure": 0.9456574010768113,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.5106592068963588
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 52,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 35, \"1\": 18, \"2\": 23, \"3\": 17, \"4\": 48, \"5\": 19, \"6\": 235, \"7\": 77, \"8\": 18, \"9\": 29, \"10\": 16, \"11\": 37, \"12\": 24, \"13\": 41, \"14\": 13, \"15\": 21, \"16\": 39, \"17\": 15, \"18\": 35, \"19\": 8, \"20\": 21, \"21\": 12, \"22\": 11, \"23\": 20, \"24\": 19, \"25\": 10, \"26\": 17, \"27\": 7, \"28\": 19, \"29\": 8, \"30\": 15, \"31\": 9, \"32\": 13, \"33\": 7, \"34\": 12, \"35\": 8, \"36\": 9, \"37\": 8, \"38\": 20, \"39\": 8, \"40\": 7, \"41\": 6, \"42\": 9, \"43\": 7, \"44\": 5, \"45\": 6, \"46\": 6, \"47\": 12, \"48\": 5, \"49\": 6, \"50\": 5, \"51\": 8}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.9701604843139648,
+    "davies_bouldin_index": 0.16000652297266718,
+    "calinski_harabasz_index": 6993.650283810793,
+    "dbcv_score": 0.8689247384063966,
+    "mean_intra_cluster_distance": 0.23231317102909088,
+    "mean_inter_cluster_distance": 12.885501861572266,
+    "separation_cohesion_ratio": 55.46608401276873,
+    "dunn_index": 0.6379908919334412,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/agglomerative_p_linkageaverage_metriccosine_threshold0.5.npy",
+    "external": {
+      "ari": 0.9670714724716037,
+      "nmi": 0.9601715477960647,
+      "homogeneity": 0.9233941865708363,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9601715477960647,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9917402938490074
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 50,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 42, \"1\": 18, \"2\": 30, \"3\": 17, \"4\": 48, \"5\": 35, \"6\": 235, \"7\": 77, \"8\": 18, \"9\": 29, \"10\": 16, \"11\": 19, \"12\": 24, \"13\": 41, \"14\": 13, \"15\": 21, \"16\": 39, \"17\": 15, \"18\": 35, \"19\": 8, \"20\": 21, \"21\": 12, \"22\": 11, \"23\": 37, \"24\": 5, \"25\": 8, \"26\": 17, \"27\": 7, \"28\": 19, \"29\": 8, \"30\": 15, \"31\": 9, \"32\": 13, \"33\": 7, \"34\": 12, \"35\": 8, \"36\": 9, \"37\": 8, \"38\": 20, \"39\": 8, \"40\": 7, \"41\": 6, \"42\": 9, \"43\": 7, \"44\": 5, \"45\": 6, \"46\": 6, \"47\": 12, \"48\": 5, \"49\": 6}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.9700273871421814,
+    "davies_bouldin_index": 0.171580010384778,
+    "calinski_harabasz_index": 6026.029039867767,
+    "dbcv_score": 0.8686753609570921,
+    "mean_intra_cluster_distance": 0.25473570823669434,
+    "mean_inter_cluster_distance": 13.125638961791992,
+    "separation_cohesion_ratio": 51.52649800316162,
+    "dunn_index": 0.6307631731033325,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.7
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/agglomerative_p_linkageaverage_metriccosine_threshold0.7.npy",
+    "external": {
+      "ari": 0.9584278643939051,
+      "nmi": 0.9537786936415692,
+      "homogeneity": 0.9116414355595325,
+      "completeness": 1.0,
+      "v_measure": 0.9537786936415693,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9907945995443759
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 42,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 235, \"1\": 25, \"2\": 12, \"3\": 12, \"4\": 54, \"5\": 55, \"6\": 27, \"7\": 40, \"8\": 25, \"9\": 13, \"10\": 8, \"11\": 25, \"12\": 41, \"13\": 29, \"14\": 28, \"15\": 21, \"16\": 20, \"17\": 15, \"18\": 23, \"19\": 20, \"20\": 39, \"21\": 8, \"22\": 8, \"23\": 11, \"24\": 77, \"25\": 21, \"26\": 15, \"27\": 35, \"28\": 12, \"29\": 17, \"30\": 5, \"31\": 15, \"32\": 13, \"33\": 9, \"34\": 12, \"35\": 8, \"36\": 19, \"37\": 9, \"38\": 12, \"39\": 12, \"40\": 10, \"41\": 8}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.9244543313980103,
+    "davies_bouldin_index": 0.2826886723188764,
+    "calinski_harabasz_index": 7609.286642620096,
+    "dbcv_score": 0.7444038876336425,
+    "mean_intra_cluster_distance": 0.30084794759750366,
+    "mean_inter_cluster_distance": 10.210567474365234,
+    "separation_cohesion_ratio": 33.93929576686252,
+    "dunn_index": 0.3097529709339142,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/agglomerative_p_linkageaverage_metriccosine_threshold0.5.npy",
+    "external": {
+      "ari": 0.9425854067553664,
+      "nmi": 0.9387590834902949,
+      "homogeneity": 0.8845862130700364,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9387590834902949,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9416361534690022
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 39,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 37, \"1\": 25, \"2\": 68, \"3\": 12, \"4\": 54, \"5\": 235, \"6\": 13, \"7\": 40, \"8\": 25, \"9\": 20, \"10\": 8, \"11\": 25, \"12\": 41, \"13\": 29, \"14\": 12, \"15\": 21, \"16\": 20, \"17\": 15, \"18\": 23, \"19\": 12, \"20\": 39, \"21\": 8, \"22\": 8, \"23\": 11, \"24\": 77, \"25\": 21, \"26\": 15, \"27\": 35, \"28\": 12, \"29\": 17, \"30\": 28, \"31\": 15, \"32\": 13, \"33\": 9, \"34\": 12, \"35\": 8, \"36\": 19, \"37\": 9, \"38\": 12}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.9145047664642334,
+    "davies_bouldin_index": 0.2903178605908461,
+    "calinski_harabasz_index": 7156.423137509885,
+    "dbcv_score": 0.7299052936910044,
+    "mean_intra_cluster_distance": 0.3353077471256256,
+    "mean_inter_cluster_distance": 10.646562576293945,
+    "separation_cohesion_ratio": 31.751615247664198,
+    "dunn_index": 0.3713843822479248,
+    "algorithm": "agglomerative",
+    "params": {
+      "linkage": "average",
+      "metric": "cosine",
+      "threshold": 0.7
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/agglomerative/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/agglomerative_p_linkageaverage_metriccosine_threshold0.7.npy",
+    "external": {
+      "ari": 0.9293462621706182,
+      "nmi": 0.9299437641026795,
+      "homogeneity": 0.8690606464461689,
+      "completeness": 1.0,
+      "v_measure": 0.9299437641026795,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9340694563253453
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 58,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 13, \"1\": 9, \"2\": 13, \"3\": 11, \"4\": 15, \"5\": 9, \"6\": 36, \"7\": 31, \"8\": 13, \"9\": 39, \"10\": 15, \"11\": 27, \"12\": 17, \"13\": 20, \"14\": 8, \"15\": 12, \"16\": 12, \"17\": 80, \"18\": 13, \"19\": 12, \"20\": 21, \"21\": 42, \"22\": 6, \"23\": 10, \"24\": 20, \"25\": 8, \"26\": 12, \"27\": 13, \"28\": 70, \"29\": 14, \"30\": 20, \"31\": 9, \"32\": 25, \"33\": 7, \"34\": 32, \"35\": 25, \"36\": 16, \"37\": 30, \"38\": 29, \"39\": 21, \"40\": 5, \"41\": 5, \"42\": 5, \"43\": 9, \"44\": 6, \"45\": 38, \"46\": 77, \"47\": 36, \"48\": 7, \"49\": 6, \"50\": 5, \"51\": 9, \"52\": 7, \"53\": 7, \"54\": 10, \"55\": 18, \"56\": 7, \"57\": 11}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.5502081001996099,
+    "davies_bouldin_index": 1.165832759029235,
+    "calinski_harabasz_index": 222.8913056613615,
+    "dbcv_score": 0.1660431999910529,
+    "mean_intra_cluster_distance": 0.21624723524207207,
+    "mean_inter_cluster_distance": 0.7281520719032276,
+    "separation_cohesion_ratio": 3.3672202610503557,
+    "dunn_index": 0.1101575586780325,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "knn",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_pca_dim16_svd_solverfull/chinese_whispers_p_distance_threshold0.4_graph_typeknn_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.5689370940515257,
+      "nmi": 0.9099537081029128,
+      "homogeneity": 0.9184664760781279,
+      "completeness": 0.9015972914571686,
+      "v_measure": 0.9099537081029129,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.45229263132303466
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 26,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 35, \"1\": 26, \"2\": 27, \"3\": 30, \"4\": 10, \"5\": 48, \"6\": 235, \"7\": 39, \"8\": 12, \"9\": 26, \"10\": 39, \"11\": 34, \"12\": 5, \"13\": 8, \"14\": 169, \"15\": 36, \"16\": 9, \"17\": 20, \"18\": 17, \"19\": 20, \"20\": 79, \"21\": 55, \"22\": 18, \"23\": 31, \"24\": 33, \"25\": 42}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.5871336262454895,
+    "davies_bouldin_index": 1.0929174690891066,
+    "calinski_harabasz_index": 246.92583860334656,
+    "dbcv_score": 0.05720319990583084,
+    "mean_intra_cluster_distance": 0.291665112562999,
+    "mean_inter_cluster_distance": 0.8463044802463252,
+    "separation_cohesion_ratio": 2.9016308217648947,
+    "dunn_index": 0.15345762608896868,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "threshold",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_pca_dim16_svd_solverfull/chinese_whispers_p_distance_threshold0.4_graph_typethreshold_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.7831132564454317,
+      "nmi": 0.8437528646437151,
+      "homogeneity": 0.7430490994783787,
+      "completeness": 0.9760323190115608,
+      "v_measure": 0.8437528646437151,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.46191063921193987
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 68,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 13, \"1\": 8, \"2\": 39, \"3\": 5, \"4\": 21, \"5\": 6, \"6\": 12, \"7\": 11, \"8\": 20, \"9\": 10, \"10\": 6, \"11\": 10, \"12\": 27, \"13\": 19, \"14\": 8, \"15\": 11, \"16\": 11, \"17\": 42, \"18\": 42, \"19\": 6, \"20\": 9, \"21\": 5, \"22\": 18, \"23\": 8, \"24\": 6, \"25\": 5, \"26\": 21, \"27\": 21, \"28\": 14, \"29\": 7, \"30\": 12, \"31\": 20, \"32\": 13, \"33\": 19, \"34\": 9, \"35\": 7, \"36\": 15, \"37\": 6, \"38\": 15, \"39\": 7, \"40\": 44, \"41\": 5, \"42\": 10, \"43\": 5, \"44\": 9, \"45\": 7, \"46\": 24, \"47\": 13, \"48\": 5, \"49\": 14, \"50\": 27, \"51\": 29, \"52\": 5, \"53\": 12, \"54\": 6, \"55\": 15, \"56\": 12, \"57\": 77, \"58\": 22, \"59\": 35, \"60\": 17, \"61\": 8, \"62\": 7, \"63\": 19, \"64\": 14, \"65\": 73, \"66\": 10, \"67\": 15}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.6017259350645593,
+    "davies_bouldin_index": 1.1343460147187396,
+    "calinski_harabasz_index": 125.22154584289137,
+    "dbcv_score": 0.26720225794516733,
+    "mean_intra_cluster_distance": 0.3075055007410634,
+    "mean_inter_cluster_distance": 0.948180475923151,
+    "separation_cohesion_ratio": 3.083458584116748,
+    "dunn_index": 0.15216141429158056,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "knn",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_pca_dim32_svd_solverfull/chinese_whispers_p_distance_threshold0.4_graph_typeknn_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.5344639113333519,
+      "nmi": 0.9297096666086861,
+      "homogeneity": 0.960214552788699,
+      "completeness": 0.901083310402455,
+      "v_measure": 0.9297096666086861,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.45240330869531337
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 77,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 13, \"1\": 8, \"2\": 15, \"3\": 5, \"4\": 5, \"5\": 8, \"6\": 6, \"7\": 6, \"8\": 8, \"9\": 9, \"10\": 11, \"11\": 24, \"12\": 19, \"13\": 8, \"14\": 12, \"15\": 6, \"16\": 11, \"17\": 29, \"18\": 5, \"19\": 235, \"20\": 6, \"21\": 5, \"22\": 5, \"23\": 5, \"24\": 8, \"25\": 5, \"26\": 5, \"27\": 7, \"28\": 7, \"29\": 6, \"30\": 21, \"31\": 6, \"32\": 13, \"33\": 19, \"34\": 9, \"35\": 7, \"36\": 6, \"37\": 5, \"38\": 6, \"39\": 10, \"40\": 7, \"41\": 5, \"42\": 5, \"43\": 5, \"44\": 36, \"45\": 5, \"46\": 5, \"47\": 9, \"48\": 6, \"49\": 8, \"50\": 19, \"51\": 39, \"52\": 10, \"53\": 20, \"54\": 6, \"55\": 15, \"56\": 5, \"57\": 21, \"58\": 42, \"59\": 10, \"60\": 7, \"61\": 5, \"62\": 77, \"63\": 6, \"64\": 12, \"65\": 9, \"66\": 35, \"67\": 5, \"68\": 7, \"69\": 17, \"70\": 6, \"71\": 8, \"72\": 5, \"73\": 6, \"74\": 5, \"75\": 6, \"76\": 5}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.8300431102677134,
+    "davies_bouldin_index": 0.777790250614282,
+    "calinski_harabasz_index": 130.3031156031216,
+    "dbcv_score": 0.5757930491932964,
+    "mean_intra_cluster_distance": 0.2626647230570783,
+    "mean_inter_cluster_distance": 0.9028283493115167,
+    "separation_cohesion_ratio": 3.437189199995189,
+    "dunn_index": 0.46982155896845024,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "threshold",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_pca_dim32_svd_solverfull/chinese_whispers_p_distance_threshold0.4_graph_typethreshold_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.9982621804912364,
+      "nmi": 0.9969540612785707,
+      "homogeneity": 0.9939266216952896,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9969540612785708,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.6360626399187737
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 79,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 12, \"1\": 19, \"2\": 16, \"3\": 12, \"4\": 8, \"5\": 16, \"6\": 11, \"7\": 14, \"8\": 24, \"9\": 23, \"10\": 16, \"11\": 10, \"12\": 20, \"13\": 20, \"14\": 23, \"15\": 23, \"16\": 9, \"17\": 7, \"18\": 15, \"19\": 9, \"20\": 9, \"21\": 12, \"22\": 20, \"23\": 6, \"24\": 18, \"25\": 9, \"26\": 19, \"27\": 9, \"28\": 6, \"29\": 11, \"30\": 14, \"31\": 19, \"32\": 12, \"33\": 14, \"34\": 17, \"35\": 12, \"36\": 8, \"37\": 19, \"38\": 11, \"39\": 7, \"40\": 12, \"41\": 15, \"42\": 13, \"43\": 13, \"44\": 7, \"45\": 8, \"46\": 8, \"47\": 23, \"48\": 20, \"49\": 7, \"50\": 10, \"51\": 8, \"52\": 21, \"53\": 8, \"54\": 29, \"55\": 24, \"56\": 12, \"57\": 12, \"58\": 20, \"59\": 11, \"60\": 11, \"61\": 31, \"62\": 7, \"63\": 13, \"64\": 17, \"65\": 10, \"66\": 9, \"67\": 13, \"68\": 18, \"69\": 9, \"70\": 22, \"71\": 15, \"72\": 17, \"73\": 7, \"74\": 7, \"75\": 13, \"76\": 13, \"77\": 15, \"78\": 16}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.5897529721260071,
+    "davies_bouldin_index": 0.7299346474311893,
+    "calinski_harabasz_index": 795.7671777688454,
+    "dbcv_score": 0.23427747460741108,
+    "mean_intra_cluster_distance": 0.48885008692741394,
+    "mean_inter_cluster_distance": 14.02553939819336,
+    "separation_cohesion_ratio": 28.690880442199692,
+    "dunn_index": 0.0006716715870425105,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "knn",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/chinese_whispers_p_distance_threshold0.4_graph_typeknn_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.26251037949331724,
+      "nmi": 0.8482717896435503,
+      "homogeneity": 0.9154814651974847,
+      "completeness": 0.7902555224775476,
+      "v_measure": 0.8482717896435503,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.671410927181296
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 16,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 35, \"1\": 12, \"2\": 15, \"3\": 27, \"4\": 75, \"5\": 102, \"6\": 49, \"7\": 31, \"8\": 20, \"9\": 41, \"10\": 164, \"11\": 19, \"12\": 85, \"13\": 78, \"14\": 115, \"15\": 235}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.6136445999145508,
+    "davies_bouldin_index": 0.827638700911737,
+    "calinski_harabasz_index": 340.65314608740414,
+    "dbcv_score": -0.031677991864294874,
+    "mean_intra_cluster_distance": 3.461097240447998,
+    "mean_inter_cluster_distance": 15.024758338928223,
+    "separation_cohesion_ratio": 4.341039067998981,
+    "dunn_index": 0.12249665707349777,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "threshold",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/chinese_whispers_p_distance_threshold0.4_graph_typethreshold_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.6916627536911056,
+      "nmi": 0.7958398612420949,
+      "homogeneity": 0.6609086579323297,
+      "completeness": 1.0,
+      "v_measure": 0.7958398612420949,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.6409520980354247
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 80,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 11, \"1\": 9, \"2\": 11, \"3\": 14, \"4\": 11, \"5\": 6, \"6\": 15, \"7\": 17, \"8\": 12, \"9\": 15, \"10\": 16, \"11\": 14, \"12\": 19, \"13\": 21, \"14\": 15, \"15\": 9, \"16\": 10, \"17\": 19, \"18\": 11, \"19\": 12, \"20\": 19, \"21\": 8, \"22\": 17, \"23\": 21, \"24\": 20, \"25\": 12, \"26\": 11, \"27\": 11, \"28\": 8, \"29\": 9, \"30\": 5, \"31\": 12, \"32\": 14, \"33\": 21, \"34\": 10, \"35\": 17, \"36\": 13, \"37\": 14, \"38\": 13, \"39\": 25, \"40\": 9, \"41\": 10, \"42\": 29, \"43\": 29, \"44\": 8, \"45\": 8, \"46\": 11, \"47\": 11, \"48\": 11, \"49\": 13, \"50\": 9, \"51\": 13, \"52\": 29, \"53\": 11, \"54\": 14, \"55\": 13, \"56\": 26, \"57\": 14, \"58\": 21, \"59\": 12, \"60\": 16, \"61\": 14, \"62\": 14, \"63\": 12, \"64\": 8, \"65\": 6, \"66\": 10, \"67\": 12, \"68\": 8, \"69\": 12, \"70\": 18, \"71\": 13, \"72\": 8, \"73\": 23, \"74\": 12, \"75\": 17, \"76\": 14, \"77\": 12, \"78\": 11, \"79\": 15}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.6101035475730896,
+    "davies_bouldin_index": 0.7820744902966499,
+    "calinski_harabasz_index": 4429.205403136744,
+    "dbcv_score": 0.1790605797216754,
+    "mean_intra_cluster_distance": 0.24657492339611053,
+    "mean_inter_cluster_distance": 12.32912540435791,
+    "separation_cohesion_ratio": 50.001538009409714,
+    "dunn_index": 0.0006753892521373928,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "knn",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/chinese_whispers_p_distance_threshold0.4_graph_typeknn_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.25945434643581416,
+      "nmi": 0.847017416073332,
+      "homogeneity": 0.9169120959423013,
+      "completeness": 0.7870238969862584,
+      "v_measure": 0.847017416073332,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.6693954576506566
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 11,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 35, \"1\": 592, \"2\": 12, \"3\": 30, \"4\": 105, \"5\": 8, \"6\": 29, \"7\": 17, \"8\": 235, \"9\": 32, \"10\": 8}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.5128819942474365,
+    "davies_bouldin_index": 0.6383187761277188,
+    "calinski_harabasz_index": 338.5435106126584,
+    "dbcv_score": -0.21507746246169332,
+    "mean_intra_cluster_distance": 1.7602436542510986,
+    "mean_inter_cluster_distance": 14.36149787902832,
+    "separation_cohesion_ratio": 8.158812471412354,
+    "dunn_index": 0.09483491629362106,
+    "algorithm": "chinese_whispers",
+    "params": {
+      "distance_threshold": 0.4,
+      "graph_type": "threshold",
+      "iterations": 20,
+      "knn_k": 10
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/chinese_whispers/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/chinese_whispers_p_distance_threshold0.4_graph_typethreshold_iterations20_knn_k10.npy",
+    "external": {
+      "ari": 0.21685230725901583,
+      "nmi": 0.5704700725067332,
+      "homogeneity": 0.3990613008760673,
+      "completeness": 1.0,
+      "v_measure": 0.5704700725067332,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.5776755240805902
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 10,
+    "number_of_noise_points": 1,
+    "noise_fraction": 0.0009066183136899365,
+    "cluster_size_distribution": "{\"0\": 630, \"1\": 39, \"2\": 235, \"3\": 36, \"4\": 35, \"5\": 77, \"6\": 21, \"7\": 19, \"8\": 5, \"9\": 5}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.2858831026609518,
+    "davies_bouldin_index": 1.191224549846087,
+    "calinski_harabasz_index": 158.83152623315442,
+    "dbcv_score": 0.01581128019950322,
+    "mean_intra_cluster_distance": 0.24239021609465397,
+    "mean_inter_cluster_distance": 0.9760521443984023,
+    "separation_cohesion_ratio": 4.026780288925736,
+    "dunn_index": 0.1848153083434326,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 3
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_pca_dim16_svd_solverfull/dbscan_p_eps0.3_metriccosine_min_samples3.npy",
+    "external": {
+      "ari": 0.1895879673929051,
+      "nmi": 0.5399304532756727,
+      "homogeneity": 0.3697977637346173,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.5399304532756726,
+      "coverage": 0.99909338168631,
+      "n_evaluated": 1102,
+      "n_total": 1103
+    },
+    "composite_score": 0.29497342979330454
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 10,
+    "number_of_noise_points": 2,
+    "noise_fraction": 0.001813236627379873,
+    "cluster_size_distribution": "{\"0\": 629, \"1\": 39, \"2\": 235, \"3\": 36, \"4\": 35, \"5\": 77, \"6\": 21, \"7\": 19, \"8\": 5, \"9\": 5}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.2915634728017379,
+    "davies_bouldin_index": 1.2881069039216888,
+    "calinski_harabasz_index": 158.8953015635022,
+    "dbcv_score": 0.01626642101706487,
+    "mean_intra_cluster_distance": 0.24243724464367214,
+    "mean_inter_cluster_distance": 0.9761090246436601,
+    "separation_cohesion_ratio": 4.0262337830077195,
+    "dunn_index": 0.18712980986615918,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_pca_dim16_svd_solverfull/dbscan_p_eps0.3_metriccosine_min_samples5.npy",
+    "external": {
+      "ari": 0.1901579929429261,
+      "nmi": 0.5403407364952518,
+      "homogeneity": 0.37018278854878395,
+      "completeness": 1.0,
+      "v_measure": 0.5403407364952519,
+      "coverage": 0.9981867633726201,
+      "n_evaluated": 1101,
+      "n_total": 1103
+    },
+    "composite_score": 0.2902536010252501
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 78,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 5, \"2\": 14, \"3\": 39, \"4\": 5, \"5\": 235, \"6\": 36, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 13, \"12\": 77, \"13\": 21, \"14\": 5, \"15\": 10, \"16\": 42, \"17\": 5, \"18\": 12, \"19\": 9, \"20\": 21, \"21\": 15, \"22\": 12, \"23\": 9, \"24\": 5, \"25\": 5, \"26\": 19, \"27\": 6, \"28\": 5, \"29\": 15, \"30\": 8, \"31\": 5, \"32\": 6, \"33\": 6, \"34\": 11, \"35\": 8, \"36\": 19, \"37\": 24, \"38\": 6, \"39\": 5, \"40\": 17, \"41\": 5, \"42\": 20, \"43\": 12, \"44\": 8, \"45\": 5, \"46\": 11, \"47\": 10, \"48\": 6, \"49\": 9, \"50\": 5, \"51\": 6, \"52\": 7, \"53\": 8, \"54\": 5, \"55\": 6, \"56\": 5, \"57\": 9, \"58\": 5, \"59\": 8, \"60\": 6, \"61\": 5, \"62\": 7, \"63\": 8, \"64\": 6, \"65\": 6, \"66\": 5, \"67\": 7, \"68\": 7, \"69\": 5, \"70\": 5, \"71\": 5, \"72\": 5, \"73\": 5, \"74\": 7, \"75\": 5, \"76\": 7, \"77\": 6}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.8359983569804378,
+    "davies_bouldin_index": 0.742515004814069,
+    "calinski_harabasz_index": 131.97783643719112,
+    "dbcv_score": 0.5857769619746442,
+    "mean_intra_cluster_distance": 0.2613025349054883,
+    "mean_inter_cluster_distance": 0.8995957666556451,
+    "separation_cohesion_ratio": 3.4427364701265675,
+    "dunn_index": 0.5519432436119818,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 3
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_pca_dim32_svd_solverfull/dbscan_p_eps0.3_metriccosine_min_samples3.npy",
+    "external": {
+      "ari": 0.9991159442517655,
+      "nmi": 0.9981302853041788,
+      "homogeneity": 0.9962675492264202,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9981302853041789,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.6430068407614445
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 78,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 5, \"2\": 14, \"3\": 39, \"4\": 5, \"5\": 235, \"6\": 36, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 13, \"12\": 77, \"13\": 21, \"14\": 5, \"15\": 10, \"16\": 42, \"17\": 5, \"18\": 12, \"19\": 9, \"20\": 21, \"21\": 15, \"22\": 12, \"23\": 9, \"24\": 5, \"25\": 5, \"26\": 19, \"27\": 6, \"28\": 5, \"29\": 15, \"30\": 8, \"31\": 6, \"32\": 6, \"33\": 11, \"34\": 8, \"35\": 19, \"36\": 24, \"37\": 6, \"38\": 5, \"39\": 17, \"40\": 20, \"41\": 12, \"42\": 8, \"43\": 5, \"44\": 11, \"45\": 10, \"46\": 6, \"47\": 9, \"48\": 6, \"49\": 7, \"50\": 8, \"51\": 5, \"52\": 6, \"53\": 5, \"54\": 9, \"55\": 5, \"56\": 8, \"57\": 6, \"58\": 7, \"59\": 8, \"60\": 5, \"61\": 6, \"62\": 6, \"63\": 5, \"64\": 7, \"65\": 7, \"66\": 5, \"67\": 5, \"68\": 5, \"69\": 5, \"70\": 5, \"71\": 5, \"72\": 5, \"73\": 7, \"74\": 5, \"75\": 7, \"76\": 5, \"77\": 6}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.8359983569804378,
+    "davies_bouldin_index": 0.742515004814069,
+    "calinski_harabasz_index": 131.97783643719112,
+    "dbcv_score": 0.5857769619746441,
+    "mean_intra_cluster_distance": 0.2613025349054883,
+    "mean_inter_cluster_distance": 0.8995957666556451,
+    "separation_cohesion_ratio": 3.4427364701265675,
+    "dunn_index": 0.5519432436119818,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_pca_dim32_svd_solverfull/dbscan_p_eps0.3_metriccosine_min_samples5.npy",
+    "external": {
+      "ari": 0.9991159442517655,
+      "nmi": 0.9981302853041788,
+      "homogeneity": 0.9962675492264202,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9981302853041789,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.6430068407614445
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 57,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 26, \"1\": 26, \"2\": 68, \"3\": 39, \"4\": 10, \"5\": 235, \"6\": 36, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 13, \"12\": 77, \"13\": 21, \"14\": 5, \"15\": 10, \"16\": 42, \"17\": 5, \"18\": 12, \"19\": 37, \"20\": 21, \"21\": 15, \"22\": 9, \"23\": 15, \"24\": 19, \"25\": 15, \"26\": 11, \"27\": 6, \"28\": 6, \"29\": 14, \"30\": 19, \"31\": 24, \"32\": 17, \"33\": 5, \"34\": 8, \"35\": 11, \"36\": 10, \"37\": 9, \"38\": 5, \"39\": 6, \"40\": 7, \"41\": 8, \"42\": 5, \"43\": 9, \"44\": 8, \"45\": 6, \"46\": 7, \"47\": 8, \"48\": 5, \"49\": 7, \"50\": 7, \"51\": 5, \"52\": 5, \"53\": 5, \"54\": 7, \"55\": 5, \"56\": 7}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.7226662755663534,
+    "davies_bouldin_index": 1.1898264453431666,
+    "calinski_harabasz_index": 102.58776275427195,
+    "dbcv_score": 0.47936214310552727,
+    "mean_intra_cluster_distance": 0.29914910379456777,
+    "mean_inter_cluster_distance": 0.9376946093426018,
+    "separation_cohesion_ratio": 3.1345392563386625,
+    "dunn_index": 0.35255236342534185,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.4,
+      "metric": "cosine",
+      "min_samples": 3
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_pca_dim32_svd_solverfull/dbscan_p_eps0.4_metriccosine_min_samples3.npy",
+    "external": {
+      "ari": 0.9561975483905905,
+      "nmi": 0.9611430214010054,
+      "homogeneity": 0.9251928236524006,
+      "completeness": 1.0,
+      "v_measure": 0.9611430214010054,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.5383608029028616
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 57,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 26, \"1\": 26, \"2\": 68, \"3\": 39, \"4\": 10, \"5\": 235, \"6\": 36, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 13, \"12\": 77, \"13\": 21, \"14\": 5, \"15\": 10, \"16\": 42, \"17\": 5, \"18\": 12, \"19\": 37, \"20\": 21, \"21\": 15, \"22\": 9, \"23\": 15, \"24\": 19, \"25\": 15, \"26\": 11, \"27\": 6, \"28\": 6, \"29\": 14, \"30\": 19, \"31\": 24, \"32\": 17, \"33\": 5, \"34\": 8, \"35\": 11, \"36\": 10, \"37\": 9, \"38\": 5, \"39\": 6, \"40\": 7, \"41\": 8, \"42\": 5, \"43\": 9, \"44\": 8, \"45\": 6, \"46\": 7, \"47\": 8, \"48\": 5, \"49\": 7, \"50\": 7, \"51\": 5, \"52\": 5, \"53\": 5, \"54\": 7, \"55\": 5, \"56\": 7}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.7226662755663534,
+    "davies_bouldin_index": 1.1898264453431666,
+    "calinski_harabasz_index": 102.58776275427195,
+    "dbcv_score": 0.47936214310552727,
+    "mean_intra_cluster_distance": 0.29914910379456777,
+    "mean_inter_cluster_distance": 0.9376946093426018,
+    "separation_cohesion_ratio": 3.1345392563386625,
+    "dunn_index": 0.35255236342534185,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.4,
+      "metric": "cosine",
+      "min_samples": 5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_pca_dim32_svd_solverfull/dbscan_p_eps0.4_metriccosine_min_samples5.npy",
+    "external": {
+      "ari": 0.9561975483905905,
+      "nmi": 0.9611430214010054,
+      "homogeneity": 0.9251928236524006,
+      "completeness": 1.0,
+      "v_measure": 0.9611430214010054,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.5383608029028616
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 61,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 16, \"2\": 19, \"3\": 39, \"4\": 5, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 18, \"12\": 77, \"13\": 21, \"14\": 5, \"15\": 20, \"16\": 42, \"17\": 5, \"18\": 12, \"19\": 9, \"20\": 21, \"21\": 15, \"22\": 12, \"23\": 9, \"24\": 10, \"25\": 24, \"26\": 6, \"27\": 5, \"28\": 15, \"29\": 8, \"30\": 37, \"31\": 12, \"32\": 8, \"33\": 19, \"34\": 24, \"35\": 11, \"36\": 17, \"37\": 17, \"38\": 20, \"39\": 6, \"40\": 13, \"41\": 6, \"42\": 11, \"43\": 9, \"44\": 6, \"45\": 7, \"46\": 8, \"47\": 5, \"48\": 6, \"49\": 9, \"50\": 8, \"51\": 6, \"52\": 7, \"53\": 8, \"54\": 6, \"55\": 6, \"56\": 7, \"57\": 7, \"58\": 5, \"59\": 5, \"60\": 7}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.9721980690956116,
+    "davies_bouldin_index": 0.13302628163972202,
+    "calinski_harabasz_index": 7605.1356173081085,
+    "dbcv_score": 0.9082552141470553,
+    "mean_intra_cluster_distance": 0.13727475702762604,
+    "mean_inter_cluster_distance": 12.50831413269043,
+    "separation_cohesion_ratio": 91.1188218688537,
+    "dunn_index": 0.42629459500312805,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 3
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/dbscan_p_eps0.3_metriccosine_min_samples3.npy",
+    "external": {
+      "ari": 0.9800225907698541,
+      "nmi": 0.9747028171517235,
+      "homogeneity": 0.9506539503444239,
+      "completeness": 1.0000000000000004,
+      "v_measure": 0.9747028171517235,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 1.0
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 61,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 16, \"2\": 19, \"3\": 39, \"4\": 5, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 18, \"12\": 77, \"13\": 21, \"14\": 5, \"15\": 20, \"16\": 42, \"17\": 5, \"18\": 12, \"19\": 9, \"20\": 21, \"21\": 15, \"22\": 12, \"23\": 9, \"24\": 10, \"25\": 24, \"26\": 6, \"27\": 5, \"28\": 15, \"29\": 8, \"30\": 37, \"31\": 12, \"32\": 8, \"33\": 19, \"34\": 24, \"35\": 11, \"36\": 17, \"37\": 17, \"38\": 20, \"39\": 6, \"40\": 13, \"41\": 6, \"42\": 11, \"43\": 9, \"44\": 6, \"45\": 7, \"46\": 8, \"47\": 5, \"48\": 6, \"49\": 9, \"50\": 8, \"51\": 6, \"52\": 7, \"53\": 8, \"54\": 6, \"55\": 6, \"56\": 7, \"57\": 7, \"58\": 5, \"59\": 5, \"60\": 7}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.9721980690956116,
+    "davies_bouldin_index": 0.13302628163972202,
+    "calinski_harabasz_index": 7605.1356173081085,
+    "dbcv_score": 0.9082552141470553,
+    "mean_intra_cluster_distance": 0.13727475702762604,
+    "mean_inter_cluster_distance": 12.50831413269043,
+    "separation_cohesion_ratio": 91.1188218688537,
+    "dunn_index": 0.42629459500312805,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/dbscan_p_eps0.3_metriccosine_min_samples5.npy",
+    "external": {
+      "ari": 0.9800225907698541,
+      "nmi": 0.9747028171517235,
+      "homogeneity": 0.9506539503444239,
+      "completeness": 1.0000000000000004,
+      "v_measure": 0.9747028171517235,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 1.0
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 53,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 16, \"2\": 19, \"3\": 39, \"4\": 5, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 18, \"12\": 77, \"13\": 21, \"14\": 29, \"15\": 20, \"16\": 48, \"17\": 18, \"18\": 12, \"19\": 19, \"20\": 21, \"21\": 15, \"22\": 12, \"23\": 9, \"24\": 10, \"25\": 24, \"26\": 5, \"27\": 15, \"28\": 8, \"29\": 37, \"30\": 12, \"31\": 8, \"32\": 19, \"33\": 23, \"34\": 17, \"35\": 17, \"36\": 20, \"37\": 11, \"38\": 9, \"39\": 6, \"40\": 7, \"41\": 8, \"42\": 6, \"43\": 9, \"44\": 8, \"45\": 6, \"46\": 13, \"47\": 8, \"48\": 6, \"49\": 7, \"50\": 7, \"51\": 5, \"52\": 7}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.9702062010765076,
+    "davies_bouldin_index": 0.15775476948191153,
+    "calinski_harabasz_index": 7165.243553920882,
+    "dbcv_score": 0.8727678085171975,
+    "mean_intra_cluster_distance": 0.21966984868049622,
+    "mean_inter_cluster_distance": 12.979272842407227,
+    "separation_cohesion_ratio": 59.08536342320345,
+    "dunn_index": 0.630570113658905,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.4,
+      "metric": "cosine",
+      "min_samples": 3
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/dbscan_p_eps0.4_metriccosine_min_samples3.npy",
+    "external": {
+      "ari": 0.9694562843641139,
+      "nmi": 0.9622890519147169,
+      "homogeneity": 0.9273189742194301,
+      "completeness": 1.0,
+      "v_measure": 0.9622890519147169,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9924410887045014
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 53,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 16, \"2\": 19, \"3\": 39, \"4\": 5, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 29, \"9\": 8, \"10\": 35, \"11\": 18, \"12\": 77, \"13\": 21, \"14\": 29, \"15\": 20, \"16\": 48, \"17\": 18, \"18\": 12, \"19\": 19, \"20\": 21, \"21\": 15, \"22\": 12, \"23\": 9, \"24\": 10, \"25\": 24, \"26\": 5, \"27\": 15, \"28\": 8, \"29\": 37, \"30\": 12, \"31\": 8, \"32\": 19, \"33\": 23, \"34\": 17, \"35\": 17, \"36\": 20, \"37\": 11, \"38\": 9, \"39\": 6, \"40\": 7, \"41\": 8, \"42\": 6, \"43\": 9, \"44\": 8, \"45\": 6, \"46\": 13, \"47\": 8, \"48\": 6, \"49\": 7, \"50\": 7, \"51\": 5, \"52\": 7}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.9702062010765076,
+    "davies_bouldin_index": 0.15775476948191153,
+    "calinski_harabasz_index": 7165.243553920882,
+    "dbcv_score": 0.8727678085171975,
+    "mean_intra_cluster_distance": 0.21966984868049622,
+    "mean_inter_cluster_distance": 12.979272842407227,
+    "separation_cohesion_ratio": 59.08536342320345,
+    "dunn_index": 0.630570113658905,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.4,
+      "metric": "cosine",
+      "min_samples": 5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/dbscan_p_eps0.4_metriccosine_min_samples5.npy",
+    "external": {
+      "ari": 0.9694562843641139,
+      "nmi": 0.9622890519147169,
+      "homogeneity": 0.9273189742194301,
+      "completeness": 1.0,
+      "v_measure": 0.9622890519147169,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9924410887045014
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 52,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 16, \"2\": 19, \"3\": 39, \"4\": 28, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 35, \"9\": 8, \"10\": 35, \"11\": 20, \"12\": 77, \"13\": 21, \"14\": 29, \"15\": 30, \"16\": 54, \"17\": 12, \"18\": 14, \"19\": 21, \"20\": 15, \"21\": 12, \"22\": 9, \"23\": 19, \"24\": 17, \"25\": 15, \"26\": 8, \"27\": 38, \"28\": 12, \"29\": 8, \"30\": 19, \"31\": 6, \"32\": 17, \"33\": 5, \"34\": 20, \"35\": 11, \"36\": 9, \"37\": 8, \"38\": 11, \"39\": 12, \"40\": 9, \"41\": 8, \"42\": 7, \"43\": 8, \"44\": 6, \"45\": 7, \"46\": 5, \"47\": 5, \"48\": 5, \"49\": 7, \"50\": 5, \"51\": 7}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.9518722891807556,
+    "davies_bouldin_index": 0.22827670995870739,
+    "calinski_harabasz_index": 7901.314050886852,
+    "dbcv_score": 0.8690456448714332,
+    "mean_intra_cluster_distance": 0.172758549451828,
+    "mean_inter_cluster_distance": 9.187310218811035,
+    "separation_cohesion_ratio": 53.18006111977008,
+    "dunn_index": 0.41309911012649536,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 3
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/dbscan_p_eps0.3_metriccosine_min_samples3.npy",
+    "external": {
+      "ari": 0.9614654462415999,
+      "nmi": 0.9576216992052441,
+      "homogeneity": 0.9186892114648877,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9576216992052441,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9762325043357464
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 52,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 6, \"1\": 16, \"2\": 19, \"3\": 39, \"4\": 28, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 35, \"9\": 8, \"10\": 35, \"11\": 20, \"12\": 77, \"13\": 21, \"14\": 29, \"15\": 30, \"16\": 54, \"17\": 12, \"18\": 14, \"19\": 21, \"20\": 15, \"21\": 12, \"22\": 9, \"23\": 19, \"24\": 17, \"25\": 15, \"26\": 8, \"27\": 38, \"28\": 12, \"29\": 8, \"30\": 19, \"31\": 6, \"32\": 17, \"33\": 5, \"34\": 20, \"35\": 11, \"36\": 9, \"37\": 8, \"38\": 11, \"39\": 12, \"40\": 9, \"41\": 8, \"42\": 7, \"43\": 8, \"44\": 6, \"45\": 7, \"46\": 5, \"47\": 5, \"48\": 5, \"49\": 7, \"50\": 5, \"51\": 7}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.9518722891807556,
+    "davies_bouldin_index": 0.22827670995870739,
+    "calinski_harabasz_index": 7901.314050886852,
+    "dbcv_score": 0.8690456448714332,
+    "mean_intra_cluster_distance": 0.172758549451828,
+    "mean_inter_cluster_distance": 9.187310218811035,
+    "separation_cohesion_ratio": 53.18006111977008,
+    "dunn_index": 0.41309911012649536,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.3,
+      "metric": "cosine",
+      "min_samples": 5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/dbscan_p_eps0.3_metriccosine_min_samples5.npy",
+    "external": {
+      "ari": 0.9614654462415999,
+      "nmi": 0.9576216992052441,
+      "homogeneity": 0.9186892114648877,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9576216992052441,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9762325043357464
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 45,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 15, \"1\": 23, \"2\": 19, \"3\": 39, \"4\": 28, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 35, \"9\": 8, \"10\": 40, \"11\": 20, \"12\": 77, \"13\": 21, \"14\": 29, \"15\": 30, \"16\": 54, \"17\": 12, \"18\": 25, \"19\": 21, \"20\": 15, \"21\": 12, \"22\": 9, \"23\": 19, \"24\": 60, \"25\": 15, \"26\": 8, \"27\": 12, \"28\": 8, \"29\": 25, \"30\": 6, \"31\": 17, \"32\": 5, \"33\": 20, \"34\": 11, \"35\": 8, \"36\": 12, \"37\": 9, \"38\": 8, \"39\": 8, \"40\": 7, \"41\": 5, \"42\": 7, \"43\": 5, \"44\": 7}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.9235910773277283,
+    "davies_bouldin_index": 0.2532077851578274,
+    "calinski_harabasz_index": 7341.133167786057,
+    "dbcv_score": 0.8092725266250279,
+    "mean_intra_cluster_distance": 0.2295115739107132,
+    "mean_inter_cluster_distance": 9.868444442749023,
+    "separation_cohesion_ratio": 42.997589509747954,
+    "dunn_index": 0.4372715651988983,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.4,
+      "metric": "cosine",
+      "min_samples": 3
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/dbscan_p_eps0.4_metriccosine_min_samples3.npy",
+    "external": {
+      "ari": 0.9411358577840908,
+      "nmi": 0.9412184957112514,
+      "homogeneity": 0.8889638626087711,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9412184957112514,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9520091339931993
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 45,
+    "number_of_noise_points": 0,
+    "noise_fraction": 0.0,
+    "cluster_size_distribution": "{\"0\": 15, \"1\": 23, \"2\": 19, \"3\": 39, \"4\": 28, \"5\": 235, \"6\": 41, \"7\": 13, \"8\": 35, \"9\": 8, \"10\": 40, \"11\": 20, \"12\": 77, \"13\": 21, \"14\": 29, \"15\": 30, \"16\": 54, \"17\": 12, \"18\": 25, \"19\": 21, \"20\": 15, \"21\": 12, \"22\": 9, \"23\": 19, \"24\": 60, \"25\": 15, \"26\": 8, \"27\": 12, \"28\": 8, \"29\": 25, \"30\": 6, \"31\": 17, \"32\": 5, \"33\": 20, \"34\": 11, \"35\": 8, \"36\": 12, \"37\": 9, \"38\": 8, \"39\": 8, \"40\": 7, \"41\": 5, \"42\": 7, \"43\": 5, \"44\": 7}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.9235910773277283,
+    "davies_bouldin_index": 0.2532077851578274,
+    "calinski_harabasz_index": 7341.133167786057,
+    "dbcv_score": 0.8092725266250279,
+    "mean_intra_cluster_distance": 0.2295115739107132,
+    "mean_inter_cluster_distance": 9.868444442749023,
+    "separation_cohesion_ratio": 42.997589509747954,
+    "dunn_index": 0.4372715651988983,
+    "algorithm": "dbscan",
+    "params": {
+      "eps": 0.4,
+      "metric": "cosine",
+      "min_samples": 5
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/dbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/dbscan_p_eps0.4_metriccosine_min_samples5.npy",
+    "external": {
+      "ari": 0.9411358577840908,
+      "nmi": 0.9412184957112514,
+      "homogeneity": 0.8889638626087711,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9412184957112514,
+      "coverage": 1.0,
+      "n_evaluated": 1103,
+      "n_total": 1103
+    },
+    "composite_score": 0.9520091339931993
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 17,
+    "number_of_noise_points": 25,
+    "noise_fraction": 0.022665457842248413,
+    "cluster_size_distribution": "{\"0\": 235, \"1\": 21, \"2\": 35, \"3\": 39, \"4\": 77, \"5\": 19, \"6\": 36, \"7\": 21, \"8\": 17, \"9\": 24, \"10\": 13, \"11\": 19, \"12\": 29, \"13\": 20, \"14\": 42, \"15\": 418, \"16\": 13}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.4532854251025229,
+    "davies_bouldin_index": 1.0475195106565893,
+    "calinski_harabasz_index": 317.8945091701045,
+    "dbcv_score": 0.5205100830199073,
+    "mean_intra_cluster_distance": 0.21577311674136038,
+    "mean_inter_cluster_distance": 1.0662067521425038,
+    "separation_cohesion_ratio": 4.941332675008482,
+    "dunn_index": 0.39174655619276544,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 10,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_pca_dim16_svd_solverfull/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size10.npy",
+    "external": {
+      "ari": 0.40207245918896234,
+      "nmi": 0.7242860274481377,
+      "homogeneity": 0.5677495449856359,
+      "completeness": 0.9999999999999998,
+      "v_measure": 0.7242860274481376,
+      "coverage": 0.9773345421577516,
+      "n_evaluated": 1078,
+      "n_total": 1103
+    },
+    "composite_score": 0.44363314826583966
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 42,
+    "number_of_noise_points": 153,
+    "noise_fraction": 0.1387126019945603,
+    "cluster_size_distribution": "{\"0\": 235, \"1\": 21, \"2\": 35, \"3\": 39, \"4\": 77, \"5\": 19, \"6\": 36, \"7\": 21, \"8\": 17, \"9\": 24, \"10\": 13, \"11\": 19, \"12\": 29, \"13\": 20, \"14\": 42, \"15\": 13, \"16\": 9, \"17\": 15, \"18\": 10, \"19\": 15, \"20\": 9, \"21\": 8, \"22\": 7, \"23\": 9, \"24\": 6, \"25\": 8, \"26\": 7, \"27\": 8, \"28\": 9, \"29\": 7, \"30\": 12, \"31\": 9, \"32\": 8, \"33\": 13, \"34\": 11, \"35\": 59, \"36\": 7, \"37\": 12, \"38\": 7, \"39\": 8, \"40\": 8, \"41\": 9}",
+    "hopkins_statistic": 0.8826324720655977,
+    "silhouette_coefficient": 0.6221927962175774,
+    "davies_bouldin_index": 1.2097709091518596,
+    "calinski_harabasz_index": 248.67251975526037,
+    "dbcv_score": 0.4946700332719646,
+    "mean_intra_cluster_distance": 0.19433663759522243,
+    "mean_inter_cluster_distance": 0.7761338879310345,
+    "separation_cohesion_ratio": 3.9937599905768617,
+    "dunn_index": 0.2683611138464209,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 5,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 16,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim16_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_pca_dim16_svd_solverfull/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size5.npy",
+    "external": {
+      "ari": 0.9748031989250984,
+      "nmi": 0.9677677015604431,
+      "homogeneity": 0.938343721715522,
+      "completeness": 0.9990967353942513,
+      "v_measure": 0.9677677015604432,
+      "coverage": 0.8612873980054397,
+      "n_evaluated": 950,
+      "n_total": 1103
+    },
+    "composite_score": 0.43666931742517723
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 24,
+    "number_of_noise_points": 329,
+    "noise_fraction": 0.29827742520398914,
+    "cluster_size_distribution": "{\"0\": 19, \"1\": 21, \"2\": 12, \"3\": 11, \"4\": 13, \"5\": 21, \"6\": 235, \"7\": 17, \"8\": 35, \"9\": 24, \"10\": 39, \"11\": 36, \"12\": 13, \"13\": 19, \"14\": 77, \"15\": 29, \"16\": 15, \"17\": 20, \"18\": 15, \"19\": 11, \"20\": 11, \"21\": 42, \"22\": 26, \"23\": 13}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.5367892337287536,
+    "davies_bouldin_index": 1.5034497368621842,
+    "calinski_harabasz_index": 123.71980093694725,
+    "dbcv_score": 0.4398419353943834,
+    "mean_intra_cluster_distance": 0.29929611989646093,
+    "mean_inter_cluster_distance": 1.104254035786348,
+    "separation_cohesion_ratio": 3.689503345944998,
+    "dunn_index": 0.6502993903983594,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 10,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_pca_dim32_svd_solverfull/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size10.npy",
+    "external": {
+      "ari": 0.994931865934013,
+      "nmi": 0.9834209291593076,
+      "homogeneity": 0.9690083193703408,
+      "completeness": 0.9982687458507232,
+      "v_measure": 0.9834209291593076,
+      "coverage": 0.7017225747960109,
+      "n_evaluated": 774,
+      "n_total": 1103
+    },
+    "composite_score": 0.21540678002305885
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 56,
+    "number_of_noise_points": 112,
+    "noise_fraction": 0.10154125113327289,
+    "cluster_size_distribution": "{\"0\": 19, \"1\": 21, \"2\": 12, \"3\": 11, \"4\": 13, \"5\": 21, \"6\": 235, \"7\": 17, \"8\": 35, \"9\": 24, \"10\": 39, \"11\": 8, \"12\": 36, \"13\": 13, \"14\": 9, \"15\": 10, \"16\": 19, \"17\": 77, \"18\": 8, \"19\": 29, \"20\": 15, \"21\": 7, \"22\": 20, \"23\": 15, \"24\": 7, \"25\": 7, \"26\": 7, \"27\": 8, \"28\": 9, \"29\": 11, \"30\": 8, \"31\": 8, \"32\": 9, \"33\": 7, \"34\": 12, \"35\": 8, \"36\": 9, \"37\": 42, \"38\": 7, \"39\": 6, \"40\": 6, \"41\": 6, \"42\": 7, \"43\": 13, \"44\": 6, \"45\": 6, \"46\": 6, \"47\": 6, \"48\": 6, \"49\": 6, \"50\": 6, \"51\": 6, \"52\": 6, \"53\": 7, \"54\": 12, \"55\": 8}",
+    "hopkins_statistic": 0.852276967390663,
+    "silhouette_coefficient": 0.7297444035716681,
+    "davies_bouldin_index": 1.1743979380491565,
+    "calinski_harabasz_index": 120.91674710492826,
+    "dbcv_score": 0.545428171169905,
+    "mean_intra_cluster_distance": 0.27354578758348613,
+    "mean_inter_cluster_distance": 0.964306095033693,
+    "separation_cohesion_ratio": 3.525209083102356,
+    "dunn_index": 0.5972114772525544,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 5,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 32,
+      "method": "pca",
+      "params": {
+        "svd_solver": "full"
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_pca_dim32_svd_solverfull.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_pca_dim32_svd_solverfull/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size5.npy",
+    "external": {
+      "ari": 0.9989335246490049,
+      "nmi": 0.9958399987574793,
+      "homogeneity": 0.9917144653494,
+      "completeness": 1.0,
+      "v_measure": 0.9958399987574793,
+      "coverage": 0.898458748866727,
+      "n_evaluated": 991,
+      "n_total": 1103
+    },
+    "composite_score": 0.4838330277861535
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 33,
+    "number_of_noise_points": 115,
+    "noise_fraction": 0.1042611060743427,
+    "cluster_size_distribution": "{\"0\": 235, \"1\": 85, \"2\": 21, \"3\": 15, \"4\": 17, \"5\": 35, \"6\": 19, \"7\": 21, \"8\": 15, \"9\": 11, \"10\": 12, \"11\": 12, \"12\": 12, \"13\": 29, \"14\": 24, \"15\": 48, \"16\": 20, \"17\": 39, \"18\": 13, \"19\": 22, \"20\": 23, \"21\": 18, \"22\": 20, \"23\": 19, \"24\": 12, \"25\": 11, \"26\": 35, \"27\": 46, \"28\": 23, \"29\": 30, \"30\": 19, \"31\": 16, \"32\": 11}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.7663350701332092,
+    "davies_bouldin_index": 1.1730576448003733,
+    "calinski_harabasz_index": 354.0375454016342,
+    "dbcv_score": 0.6463197861748057,
+    "mean_intra_cluster_distance": 0.6154555082321167,
+    "mean_inter_cluster_distance": 13.198719024658203,
+    "separation_cohesion_ratio": 21.445447880662,
+    "dunn_index": 0.07250676304101944,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 10,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size10.npy",
+    "external": {
+      "ari": 0.9551450011355644,
+      "nmi": 0.9436430495214198,
+      "homogeneity": 0.8932994184341799,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9436430495214199,
+      "coverage": 0.8957388939256573,
+      "n_evaluated": 988,
+      "n_total": 1103
+    },
+    "composite_score": 0.7142394428712555
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 58,
+    "number_of_noise_points": 10,
+    "noise_fraction": 0.009066183136899365,
+    "cluster_size_distribution": "{\"0\": 235, \"1\": 21, \"2\": 77, \"3\": 8, \"4\": 8, \"5\": 9, \"6\": 15, \"7\": 17, \"8\": 19, \"9\": 29, \"10\": 6, \"11\": 21, \"12\": 15, \"13\": 11, \"14\": 12, \"15\": 12, \"16\": 6, \"17\": 6, \"18\": 6, \"19\": 29, \"20\": 8, \"21\": 7, \"22\": 7, \"23\": 9, \"24\": 8, \"25\": 24, \"26\": 6, \"27\": 42, \"28\": 39, \"29\": 7, \"30\": 13, \"31\": 8, \"32\": 6, \"33\": 7, \"34\": 23, \"35\": 18, \"36\": 20, \"37\": 6, \"38\": 10, \"39\": 6, \"40\": 7, \"41\": 19, \"42\": 11, \"43\": 46, \"44\": 6, \"45\": 29, \"46\": 6, \"47\": 6, \"48\": 6, \"49\": 17, \"50\": 6, \"51\": 9, \"52\": 8, \"53\": 20, \"54\": 10, \"55\": 19, \"56\": 21, \"57\": 11}",
+    "hopkins_statistic": 0.9969394270821487,
+    "silhouette_coefficient": 0.9486467838287354,
+    "davies_bouldin_index": 0.3545867068204787,
+    "calinski_harabasz_index": 5391.681263056637,
+    "dbcv_score": 0.8627298787596663,
+    "mean_intra_cluster_distance": 0.18089066445827484,
+    "mean_inter_cluster_distance": 12.788717269897461,
+    "separation_cohesion_ratio": 70.69860298317037,
+    "dunn_index": 0.04365089163184166,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 5,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 10
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors10/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size5.npy",
+    "external": {
+      "ari": 0.9759434822299667,
+      "nmi": 0.9699755095273235,
+      "homogeneity": 0.9454561244751513,
+      "completeness": 0.9958005222466323,
+      "v_measure": 0.9699755095273234,
+      "coverage": 0.9909338168631007,
+      "n_evaluated": 1093,
+      "n_total": 1103
+    },
+    "composite_score": 0.959664174277506
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 35,
+    "number_of_noise_points": 78,
+    "noise_fraction": 0.07071622846781506,
+    "cluster_size_distribution": "{\"0\": 235, \"1\": 13, \"2\": 12, \"3\": 21, \"4\": 15, \"5\": 29, \"6\": 39, \"7\": 43, \"8\": 77, \"9\": 17, \"10\": 21, \"11\": 11, \"12\": 20, \"13\": 54, \"14\": 19, \"15\": 15, \"16\": 25, \"17\": 41, \"18\": 28, \"19\": 12, \"20\": 15, \"21\": 13, \"22\": 12, \"23\": 12, \"24\": 12, \"25\": 25, \"26\": 20, \"27\": 40, \"28\": 37, \"29\": 23, \"30\": 11, \"31\": 14, \"32\": 17, \"33\": 11, \"34\": 16}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.8097754716873169,
+    "davies_bouldin_index": 1.185759426076051,
+    "calinski_harabasz_index": 767.1505864705787,
+    "dbcv_score": 0.6643241282639056,
+    "mean_intra_cluster_distance": 0.398567259311676,
+    "mean_inter_cluster_distance": 9.946739196777344,
+    "separation_cohesion_ratio": 24.956237534300534,
+    "dunn_index": 0.11602189391851425,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 10,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size10.npy",
+    "external": {
+      "ari": 0.9521968531198728,
+      "nmi": 0.9406001579803355,
+      "homogeneity": 0.8878613349489963,
+      "completeness": 1.0000000000000002,
+      "v_measure": 0.9406001579803355,
+      "coverage": 0.929283771532185,
+      "n_evaluated": 1025,
+      "n_total": 1103
+    },
+    "composite_score": 0.7591466150644347
+  },
+  {
+    "filtered_at": null,
+    "number_of_clusters": 57,
+    "number_of_noise_points": 29,
+    "noise_fraction": 0.02629193109700816,
+    "cluster_size_distribution": "{\"0\": 235, \"1\": 13, \"2\": 12, \"3\": 21, \"4\": 8, \"5\": 15, \"6\": 8, \"7\": 29, \"8\": 39, \"9\": 9, \"10\": 8, \"11\": 77, \"12\": 29, \"13\": 6, \"14\": 17, \"15\": 21, \"16\": 11, \"17\": 9, \"18\": 7, \"19\": 13, \"20\": 19, \"21\": 6, \"22\": 15, \"23\": 6, \"24\": 42, \"25\": 8, \"26\": 41, \"27\": 6, \"28\": 19, \"29\": 12, \"30\": 13, \"31\": 12, \"32\": 6, \"33\": 9, \"34\": 12, \"35\": 12, \"36\": 20, \"37\": 13, \"38\": 10, \"39\": 7, \"40\": 19, \"41\": 6, \"42\": 40, \"43\": 7, \"44\": 16, \"45\": 10, \"46\": 7, \"47\": 8, \"48\": 10, \"49\": 6, \"50\": 11, \"51\": 14, \"52\": 6, \"53\": 6, \"54\": 6, \"55\": 11, \"56\": 16}",
+    "hopkins_statistic": 0.9960600102056041,
+    "silhouette_coefficient": 0.911210298538208,
+    "davies_bouldin_index": 0.6877870011369219,
+    "calinski_harabasz_index": 4126.81926832353,
+    "dbcv_score": 0.8326461423040306,
+    "mean_intra_cluster_distance": 0.14306120574474335,
+    "mean_inter_cluster_distance": 9.260111808776855,
+    "separation_cohesion_ratio": 64.72832212318404,
+    "dunn_index": 0.10642388463020325,
+    "algorithm": "hdbscan",
+    "params": {
+      "allow_single_cluster": false,
+      "cluster_selection_epsilon": 0.0,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean",
+      "min_cluster_size": 5,
+      "min_samples": null
+    },
+    "embedding_meta": {
+      "detector": "lfw",
+      "dim": 8,
+      "method": "umap",
+      "params": {
+        "metric": "cosine",
+        "min_dist": 0.0,
+        "n_neighbors": 15
+      }
+    },
+    "embedding_file": "data/lfw_hard/reduced/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15.npy",
+    "labels_file": "data/lfw_hard/clusters/hdbscan/lfw_umap_dim8_metriccosine_min_dist0.0_n_neighbors15/hdbscan_p_allow_single_clusterFalse_cluster_selection_epsilon0.0_cluster_selection_methodeom_metriceuclidean_min_cluster_size5.npy",
+    "external": {
+      "ari": 0.9851652922153296,
+      "nmi": 0.9784276026607698,
+      "homogeneity": 0.9577662877434484,
+      "completeness": 1.0,
+      "v_measure": 0.9784276026607697,
+      "coverage": 0.9737080689029919,
+      "n_evaluated": 1074,
+      "n_total": 1103
+    },
+    "composite_score": 0.8994759284995507
+  }
+]
