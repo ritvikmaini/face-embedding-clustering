@@ -1,0 +1,25 @@
+# Data (regenerated / downloaded; never committed)
+/data/
+*.npy
+*.npz
+# Credentials & secrets (defense in depth; none should ever exist here)
+*.json.key
+*service-account*.json
+tb-bi-prod*.json
+*.env
+.env
+# Thesis/presentation are added explicitly after human leak review only
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+# Notebooks: committed WITH curated outputs (see LEDGER R-023); only strip checkpoints
+.ipynb_checkpoints/
+# OS / IDE
+.DS_Store
+.idea/

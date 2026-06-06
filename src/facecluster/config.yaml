@@ -1,0 +1,41 @@
+# Fresh public grid, sized for fast synthetic CI. Counts reported in config.py docstring/tests.
+random_state: 42
+
+reduce:
+  pca:
+    dimensions: [16, 32]
+    svd_solver: "full"
+  umap:
+    dimensions: [8]
+    n_neighbors: [10, 15]
+    min_dist: [0.0]
+    metric: "cosine"
+    force_approximation_algorithm: true
+
+clustering:
+  dbscan:
+    eps: [0.3, 0.4]
+    min_samples: [3, 5]
+    metric: ["cosine"]
+  hdbscan:                      # FLAT — no phase nesting (R-006)
+    min_cluster_size: [5, 10]
+    min_samples: [null]
+    metric: ["euclidean"]
+    cluster_selection_method: ["eom"]
+    cluster_selection_epsilon: [0.0]
+    allow_single_cluster: [false]
+  agglomerative:
+    threshold: [0.5, 0.7]
+    linkage: ["average"]
+    metric: ["cosine"]
+  chinese_whispers:
+    graph_type: ["knn", "threshold"]
+    distance_threshold: [0.4]
+    knn_k: [10]
+    iterations: [20]
+
+evaluate:
+  tier1: { min_clusters: 3, max_noise_fraction: 0.80, min_hopkins: 0.60 }
+  tier2: { min_silhouette: 0.10 }
+  silhouette_sample: 10000
+  composite_weights: { silhouette: 0.35, dbcv: 0.15, noise: 0.20, dbi: 0.10, hopkins: 0.20 }
